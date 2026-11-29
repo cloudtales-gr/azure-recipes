@@ -1315,6 +1315,13 @@
       "slug": "ai-07-ai-foundry-agent-tools-managed-identity"
     },
     {
+      "id": "AI-08",
+      "category": "AI",
+      "order": 8,
+      "title": "AI gateway for a multitenant app: per-tenant token limits and isolation tests",
+      "slug": "ai-08-ai-gateway-multitenant-token-limits-isolation"
+    },
+    {
       "id": "MIG-01",
       "category": "MIG",
       "order": 1,

@@ -237,7 +237,7 @@ tools/catalog.py          catalog checks (CI) and this README's list
 - ⬜ **COST-05** Start and stop VMs on a schedule
 - ⬜ **COST-06** Cost exports to a storage account and a simple Excel or Power BI view
 
-### Azure AI (0/7)
+### Azure AI (1/8)
 
 - ⬜ **AI-01** Azure OpenAI in AI Foundry: a model deployment behind a private endpoint
 - ⬜ **AI-02** Call Azure OpenAI with managed identity, no API keys
@@ -246,6 +246,7 @@ tools/catalog.py          catalog checks (CI) and this README's list
 - ⬜ **AI-05** Document Intelligence: extract fields from invoices
 - ⬜ **AI-06** Content Safety in front of a chatbot
 - ⬜ **AI-07** An AI Foundry agent with tools and managed identity
+- ✅ **AI-08** [AI gateway for a multitenant app: per-tenant token limits and isolation tests](recipes/ai-08-ai-gateway-multitenant-token-limits-isolation/) · [article](https://cloudtales.gr/recipes/ai/ai-08-ai-gateway-multitenant-token-limits-isolation/)
 
 ### Migration (0/6)
 
