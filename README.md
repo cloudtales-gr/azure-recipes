@@ -79,9 +79,9 @@ tools/catalog.py          catalog checks (CI) and this README's list
 - ⬜ **NET-15** Network Watcher: troubleshooting "it doesn't connect"
 - ✅ **NET-16** [Cloud Shell in a private VNet: deploy it, tear it down, free a stuck subnet](recipes/net-16-cloud-shell-private-vnet-deploy-teardown/) · [article](https://cloudtales.gr/recipes/networking/net-16-cloud-shell-private-vnet-deploy-teardown/)
 
-### Virtual Machines (0/12)
+### Virtual Machines (1/12)
 
-- ⬜ **VM-01** Windows Server 2025 VM with PowerShell and az CLI
+- ✅ **VM-01** [Windows Server 2025 VM with PowerShell and az CLI](recipes/vm-01-windows-server-2025-vm-powershell-az-cli/) · [article](https://cloudtales.gr/recipes/virtual-machines/vm-01-windows-server-2025-vm-powershell-az-cli/)
 - ⬜ **VM-02** Ubuntu 24.04 VM with SSH keys and cloud-init
 - ⬜ **VM-03** Auto-shutdown, resize and deallocate: stop paying for idle VMs
 - ⬜ **VM-04** Managed disks: add, expand, snapshot, restore
